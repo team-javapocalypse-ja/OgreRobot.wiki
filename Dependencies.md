@@ -1,0 +1,1 @@
+As we are using [Lombok](https://projectlombok.org/) on this Project. If you are using IDE, it is necessary to install a valid Lombok plugin.  
